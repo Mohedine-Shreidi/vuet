@@ -1,0 +1,11 @@
+node_modules/
+packages/*/node_modules/
+packages/backend/dist/
+packages/frontend/dist/
+packages/frontend/.vite/
+coverage/
+.env
+.env.*
+!.env.example
+packages/backend/.env
+packages/backend/prisma/dev.db
